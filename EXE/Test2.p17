@@ -1,0 +1,30 @@
+ACTION_NAME PROG;
+
+VARIABLE[
+INT_16T A;
+REAL32 AR[5],ORR[2];
+];
+
+
+START
+A = 1;
+AR[A] = 10;
+AR[2] = AR[1] MUL 2;
+
+GET ORR[1];
+
+PUT "AR[2]=";
+PUT AR[2];
+PUT "ORR[1]=";
+PUT ORR[1];
+
+IF AR[2] GE ORR[1]
+	START
+	PUT "AR[2] GE ORR[1]";
+	STOP
+ELSE
+	START
+	PUT "AR[2] LE ORR[1]";
+	STOP
+
+STOP

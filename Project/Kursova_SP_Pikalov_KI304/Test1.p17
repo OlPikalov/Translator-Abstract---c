@@ -1,0 +1,17 @@
+ACTION_NAME PROG;
+
+VARIABLE[
+INT_16T A;
+];
+
+START
+
+GET A;
+
+WHILE A GE 0
+    START
+    A = A SUB 1;
+    PUT A;
+    STOP
+
+STOP

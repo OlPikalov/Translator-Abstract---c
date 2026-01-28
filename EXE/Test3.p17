@@ -1,0 +1,51 @@
+ACTION_NAME PROG;
+
+VARIABLE[
+INT_16T A,E;
+REAL32 B;
+INT_16T C;];
+
+START
+C = 10 ADD 2;
+A = 10 MUL 2;
+B = 10.15 SUB 1.28;
+GET A;
+
+
+IF B == A 
+    START
+    /*C = 30;*/
+    STOP
+IF NOT(C LE B) 
+    START
+    B = 10201.332;
+    PUT "B = ";
+    PUT B;
+    STOP
+
+IF C GE B AND A != B
+    START
+	B = B SUB A;
+    STOP
+ELSE
+    START
+	C = 20;
+    STOP
+
+
+ B = 10;
+ C = 42 MUL 21;
+ A = 10 MOD 2; 
+E = B ADD C;
+
+PUT "B =";
+PUT B;
+PUT "A =";
+PUT A;
+PUT "C =";
+PUT C;
+PUT "E =";
+PUT E;
+
+STOP 
+

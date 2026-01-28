@@ -1,0 +1,24 @@
+ACTION_NAME ;
+VARIABLE[
+INT_16T A, E;
+REAL32 B;
+INT_16T C; ];
+
+START
+C = C ADD B;
+IDE = C SUB B;
+B = C DIV C;
+
+GET A
+PUT A;
+
+IF B == A 
+    START
+    /*C = 30;*/
+    STOP
+
+ B = 10;
+ C = 42 MUL 21;
+ A = 10 MOD ; 
+
+STOP

@@ -1,0 +1,17 @@
+﻿  CodeGenerator.cpp
+  Kursova_SP_Pikalov_KI304.cpp
+  Lec_analyzator.cpp
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Lec_analyzator.cpp(217,24): warning C4018: '<': signed/unsigned mismatch
+  Syntax.cpp
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(23,15): warning C4018: '>=': signed/unsigned mismatch
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(337,66): warning C4244: '=': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(377,70): warning C4244: '=': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(517,32): warning C4018: '>=': signed/unsigned mismatch
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(661,36): warning C4018: '>=': signed/unsigned mismatch
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(743,32): warning C4018: '>=': signed/unsigned mismatch
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(805,32): warning C4018: '>=': signed/unsigned mismatch
+  Sуmantic analysis.cpp
+  Generating Code...
+C:\Users\Lenovo\Downloads\Translator-Abstract---c\Kursova_SP_Pikalov_KI304\Syntax.cpp(992): warning C4715: 'find': not all control paths return a value
+  LINK : C:\Users\Lenovo\Downloads\Translator-Abstract---c\x64\Debug\Kursova_SP_Pikalov_KI304.exe not found or not built by the last incremental link; performing full link
+  Kursova_SP_Pikalov_KI304.vcxproj -> C:\Users\Lenovo\Downloads\Translator-Abstract---c\x64\Debug\Kursova_SP_Pikalov_KI304.exe
